@@ -62,9 +62,8 @@ Total Fraud Value by Product Category
 
 The dashboard focuses on both fraud frequency and monetary impact, making it easier to identify patterns that may not be visible when looking at transaction counts alone.
 
-Fraud Detection Analysis Dashboard
 
-Key Findings
+Key Findings:
 
 Some of the observations from the analysis include:
 
