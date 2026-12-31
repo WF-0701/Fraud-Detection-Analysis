@@ -1,6 +1,6 @@
 Fraud Detection Analysis
 
-Project Overview
+Project Overview:
 
 This project explores transaction data to identify fraud patterns and understand where fraudulent activity is more prominent. 
 The main focus was on using SQL to analyze transaction records and building an interactive Power BI dashboard to present the findings.
@@ -9,58 +9,40 @@ The project uses the IEEE-CIS Fraud Detection dataset. SQL analysis was performe
 
 The goal was to look beyond the overall fraud rate and examine how fraud patterns vary across product categories, device types, card types, and transaction months.
 
-Tools Used
+Tools Used:
 
 SQL (DuckDB)/Hex
-
 Power BI Desktop
-
 Python (Google Colab)
 
-SQL Analysis
+SQL Analysis:
 
 SQL was the primary tool used for data exploration and analysis.
-
 The analysis covered:
 
-Total transaction volume and fraudulent transaction count.
-
-Overall fraud rate.
-
-Total monetary value associated with fraudulent transactions.
-
-Fraud rates across different product categories.
-
-Fraud rates by device type and card type.
-
-Monthly variations in fraud rates.
-
-Comparison of fraudulent transaction values across product categories.
+Total transaction volume and fraudulent transaction count
+Overall fraud rate
+Total monetary value associated with fraudulent transactions
+Fraud rates across different product categories
+Fraud rates by device type and card type
+Monthly variations in fraud rates
+Comparison of fraudulent transaction values across product categories
 
 The transaction and identity datasets were also joined using TransactionID to bring together transaction-level and identity-related information.
 
-Dashboard
+Dashboard:
 
 The Power BI dashboard presents the key findings through KPI cards and visualizations.
 
 The dashboard includes:
-
 Total Transactions
-
 Total Fraud Transactions
-
 Fraud Rate
-
 Total Fraud Value
-
 Fraud Rate by Transaction Month
-
 Fraud Rate by Card Type
-
 Fraud Rate by Product Category
-
 Fraud Rate by Device Type
-
 Total Fraud Value by Product Category
 
 The dashboard focuses on both fraud frequency and monetary impact, making it easier to identify patterns that may not be visible when looking at transaction counts alone.
@@ -74,18 +56,14 @@ The overall fraud rate was approximately 3.50% across 590,540 transactions.
 Fraudulent transactions accounted for approximately $3.08 million in transaction value.
 
 Product category C had the highest fraud rate at 11.69%.
-
 Product category W accounted for the highest fraudulent transaction value, approximately $2.05 million.
-
 Mobile transactions had a higher fraud rate (10.17%) than desktop transactions (6.52%).
-
 Credit card transactions had a higher fraud rate (6.68%) than debit card transactions (2.43%).
-
 Fraud rates varied across the months represented in the dataset, with July showing the highest rate at approximately 4.39%.
 
 These findings highlight differences in fraud patterns across transaction categories and provide areas that could be explored further.
 
-Limitations
+Limitations:
 
 Dataset availability: 
 The original dataset files are not included in this GitHub repository. 
