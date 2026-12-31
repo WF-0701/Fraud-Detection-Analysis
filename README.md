@@ -12,7 +12,9 @@ The goal was to look beyond the overall fraud rate and examine how fraud pattern
 Tools Used:
 
 SQL (DuckDB)/Hex
+
 Power BI Desktop
+
 Python (Google Colab)
 
 SQL Analysis:
@@ -21,11 +23,17 @@ SQL was the primary tool used for data exploration and analysis.
 The analysis covered:
 
 Total transaction volume and fraudulent transaction count
+
 Overall fraud rate
+
 Total monetary value associated with fraudulent transactions
+
 Fraud rates across different product categories
+
 Fraud rates by device type and card type
+
 Monthly variations in fraud rates
+
 Comparison of fraudulent transaction values across product categories
 
 The transaction and identity datasets were also joined using TransactionID to bring together transaction-level and identity-related information.
@@ -35,14 +43,23 @@ Dashboard:
 The Power BI dashboard presents the key findings through KPI cards and visualizations.
 
 The dashboard includes:
+
 Total Transactions
+
 Total Fraud Transactions
+
 Fraud Rate
+
 Total Fraud Value
+
 Fraud Rate by Transaction Month
+
 Fraud Rate by Card Type
+
 Fraud Rate by Product Category
+
 Fraud Rate by Device Type
+
 Total Fraud Value by Product Category
 
 The dashboard focuses on both fraud frequency and monetary impact, making it easier to identify patterns that may not be visible when looking at transaction counts alone.
